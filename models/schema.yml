@@ -1,0 +1,9 @@
+version: 2
+
+models:
+  - name: passengers
+    columns:
+      - name: passengerid
+        tests:
+          - unique
+          - not_null
